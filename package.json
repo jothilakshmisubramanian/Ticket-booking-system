@@ -1,0 +1,13 @@
+{
+  "name": "ticket-booking-system",
+  "version": "1.0.0",
+  "description": "Train Ticket Booking System REST API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3"
+  }
+}
